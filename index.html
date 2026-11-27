@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fake Review Detection</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+            <a class="navbar-brand" href="#home">Fake Review Detection</a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="#check-review">Check Review</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#accuracy-chart">Accuracy Chart</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Additional Features</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+<!-- Hero Section -->
+<section id="home" class="hero text-center text-white py-5">
+    <div class="container">
+        <h1>Fake Review Detection System</h1>
+        <p>Using AI to detect fake reviews and visualize accuracy through diagrams.</p>
+        <a href="#check-review" class="btn btn-light btn-lg">Start Now</a>
+    </div>
+</section>
+
+    <!-- User-friendly Review Testing Interface -->
+    <section id="check-review" class="section py-5">
+        <div class="container">
+            <h2 class="text-center">Test a Review</h2>
+            <p class="text-center">Enter a review to see if it's fake or real. Our AI will give a verdict!</p>
+            <form id="reviewForm" class="text-center">
+                <div class="form-group">
+                    <textarea id="reviewInput" class="form-control" rows="5" placeholder="Enter your review here..." required></textarea>
+                </div>
+                <button type="button" class="btn btn-primary" onclick="checkReview()">Check Review</button>
+            </form>
+            <p id="reviewResult" class="result mt-3"></p>
+        </div>
+    </section>
+
+    <!-- Accuracy Visualization Section with Chart -->
+    <section id="accuracy-chart" class="section py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center">Accuracy Visualization</h2>
+            <p class="text-center">We measure accuracy using deep learning models. Here's the performance data:</p>
+            <canvas id="accuracyChart" width="300" height="300" class="img-fluid"></canvas>
+        </div>
+    </section>
+
+    <!-- Additional Features Section -->
+    <section id="features" class="section py-5">
+        <div class="container">
+            <h2 class="text-center">Additional Features</h2>
+            <ul class="list-group">
+                <li class="list-group-item">Graphical representation of review patterns.</li>
+                <li class="list-group-item">AI-based in-depth review analysis.</li>
+                <li class="list-group-item">User-friendly, intuitive review interface.</li>
+                <li class="list-group-item">Real-time insights and predictions.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Structured Footer with Proper Layout -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>About Us</h5>
+                    <p>Our system helps detect fake reviews using machine learning and provides detailed accuracy insights.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <p>Email: <a href="mailto:example@example.com" class="text-white">example@example.com</a></p>
+                    <p>Phone: +123 456 7890</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Follow Us</h5>
+                    <div class="social-icons">
+                        <a href="#" class="text-white mr-2"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-white mr-2"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-3">&copy; 2024 Fake Review Detection Project | All Rights Reserved</p>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.3/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
